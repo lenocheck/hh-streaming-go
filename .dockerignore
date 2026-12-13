@@ -1,0 +1,8 @@
+logs
+outputs
+results
+report
+archive
+report_img
+__pycache__
+*.pyc

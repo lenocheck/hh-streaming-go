@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+warehouse/
+warehouse_s3/
+warehouse_backup*/
+report_img/

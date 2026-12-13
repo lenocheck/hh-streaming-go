@@ -1,0 +1,46 @@
+services:
+  kafka:
+    image: apache/kafka:3.9.0
+    container_name: hh-kafka
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: INTERNAL://:19092,EXTERNAL://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: INTERNAL://kafka:19092,EXTERNAL://localhost:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: INTERNAL:PLAINTEXT,EXTERNAL:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_NUM_PARTITIONS: 1
+      KAFKA_HEAP_OPTS: "-Xms768m -Xmx768m"
+    volumes:
+      - kafka-data:/var/lib/kafka/data
+
+  stream:
+    build: .
+    image: hh-stream:1.0
+    container_name: hh-stream
+    working_dir: /app
+    environment:
+      KAFKA_BOOTSTRAP: kafka:19092
+      OLLAMA_URL: http://host.docker.internal:11434
+      MODEL: tdecision-2b-16k
+      MODEL_LABEL: T-Decision-1-2B
+      CHUNK_CHARS: "8000"
+      MIN_P: "0.6"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./:/app
+      - ../hw6/warehouse:/work/warehouse
+    command: sleep infinity
+
+volumes:
+  kafka-data:
