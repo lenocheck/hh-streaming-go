@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "answer",
+  "description": "Сообщение топика answers: результат анализа одной вакансии. Ключ сообщения: vacancy_id (строкой).",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии"},
+    "grade": {"type": "string", "enum": ["junior", "middle", "senior", "lead"], "description": "грейд"},
+    "work_format": {"type": "string", "enum": ["офис", "гибрид", "удалённо", "не указано"], "description": "формат работы"},
+    "model": {"type": "string", "minLength": 1, "description": "название использованной модели"},
+    "answered_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}$",
+                    "description": "время ответа, ISO 8601, UTC"},
+    "grade_confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "уверенность модели в грейде (свое поле)"},
+    "n_chunks": {"type": "integer", "minimum": 1, "description": "на сколько частей разрезано описание (своё поле)"},
+    "latency_ms": {"type": "integer", "minimum": 0, "description": "время работы модели над вакансией, мс (своё поле)"}
+  },
+  "required": ["vacancy_id", "grade", "work_format", "model", "answered_at", "grade_confidence", "n_chunks", "latency_ms"],
+  "additionalProperties": false
+}

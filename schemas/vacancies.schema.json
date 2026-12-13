@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "vacancy",
+  "description": "Сообщение топика vacancies: одна вакансия. Ключ сообщения: vacancy_id (строкой).",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии"},
+    "name": {"type": "string", "minLength": 1, "description": "название"},
+    "description": {"type": "string", "description": "текст описания"},
+    "sent_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}$",
+                "description": "время отправки в топик, ISO 8601, UTC, например 2026-12-10T19:05:00"}
+  },
+  "required": ["vacancy_id", "name", "description", "sent_at"],
+  "additionalProperties": false
+}
