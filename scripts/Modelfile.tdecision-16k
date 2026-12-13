@@ -1,0 +1,3 @@
+﻿FROM hf.co/zaharinea/T-Decision-1-2B-SystemOne-GGUF:Q4_K_M
+PARAMETER num_ctx 16384
+PARAMETER num_batch 8192
