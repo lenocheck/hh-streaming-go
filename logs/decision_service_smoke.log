@@ -1,0 +1,9 @@
+2026-12-11T15:35:35Z [decision_service] старт: модель=tdecision-2b-16k, группа=decision-service_smoke, vacancies_smoke -> answers_smoke, кусок=2000 симв.
+2026-12-11T15:35:35Z [decision_service] назначен раздел vacancies_smoke[0]: закоммиченный offset группы = нет (чтение с начала топика)
+2026-12-11T15:35:51Z [decision_service] offset=0 vacancy_id=107118795 grade=senior (0.88) format=удалённо кусков=1 время=3012 мс | обработано 1, 3.7 вак./мин
+2026-12-11T15:35:54Z [decision_service] offset=1 vacancy_id=106870480 grade=senior (0.87) format=гибрид кусков=1 время=3124 мс | обработано 2, 6.1 вак./мин
+2026-12-11T15:35:58Z [decision_service] offset=2 vacancy_id=106666239 grade=senior (0.96) format=гибрид кусков=1 время=3478 мс | обработано 3, 7.8 вак./мин
+2026-12-11T15:36:13Z [decision_service] offset=3 vacancy_id=106662282 grade=senior (0.48) format=гибрид кусков=4 время=15093 мс | обработано 4, 6.3 вак./мин
+2026-12-11T15:36:26Z [decision_service] offset=4 vacancy_id=106633548 grade=senior (0.68) format=удалённо кусков=4 время=13247 мс | обработано 5, 5.8 вак./мин
+2026-12-11T15:39:14Z [decision_service] новых сообщений нет 180 с, выходим
+2026-12-11T15:39:14Z [decision_service] остановлен штатно, обработано в этом запуске: 5

@@ -1,0 +1,58 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261211162407
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 17276
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage3.txt
+PS C:\hh-work\hw7> docker compose up -d kafka
+
+PS C:\hh-work\hw7> Start-Sleep 20
+PS C:\hh-work\hw7> docker compose ps
+
+PS C:\hh-work\hw7> docker logs hh-kafka --tail 15
+
+PS C:\hh-work\hw7> .\scripts\create_topics.ps1
+
+
+
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:19092 --create --topic smoke --partitions 1 --replication-factor 1
+
+PS C:\hh-work\hw7> "hello-kafka" | docker exec -i hh-kafka /opt/kafka/bin/kafka-console-producer.sh --bootstrap-server kafka:19092 --topic smoke
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server kafka:19092 --topic smoke --from-beginning --max-messages 1 --timeout-ms 15000
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:19092 --delete --topic smoke
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:19092 --list
+
+PS C:\hh-work\hw7> Get-ChildItem schemas
+
+
+    Каталог: C:\hh-work\hw7\schemas
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        11.12.2026     15:44           1622 answers.schema.json
+-a----        11.12.2026     15:44            861 vacancies.schema.json
+
+
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261211163630
+**********************

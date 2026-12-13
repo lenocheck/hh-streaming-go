@@ -1,0 +1,49 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261211183400
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 25524
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage5.txt
+PS C:\hh-work\hw7> docker compose up -d kafka stream
+
+PS C:\hh-work\hw7> $k = "/opt/kafka/bin/kafka-topics.sh"
+PS C:\hh-work\hw7> docker exec hh-kafka $k --bootstrap-server kafka:19092 --create --topic vacancies_smoke --partitions 1 --replication-factor 1
+
+PS C:\hh-work\hw7> docker exec hh-kafka $k --bootstrap-server kafka:19092 --create --topic answers_smoke --partitions 1 --replication-factor 1
+
+PS C:\hh-work\hw7> docker compose exec -e SFX=_smoke stream python -u src/sink.py --idle-exit 180
+
+PS C:\hh-work\hw7> docker compose exec -T -e SFX=_smoke stream python src/40_check_table.py --expected-n 5
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:19092 --describe --group decision-service_smoke
+           -               -               -
+PS C:\hh-work\hw7> docker exec hh-kafka $k --bootstrap-server kafka:19092 --delete --topic vacancies_smoke
+
+PS C:\hh-work\hw7> docker exec hh-kafka $k --bootstrap-server kafka:19092 --delete --topic answers_smoke
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:19092 --delete --group decision-service_smoke
+
+PS C:\hh-work\hw7> docker exec hh-kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:19092 --delete --group iceberg-sink_smoke
+
+PS C:\hh-work\hw7> docker compose exec -T -e SFX=_smoke stream python -c "from spark_common import get_pyiceberg; get_pyiceberg().purge_table('gold.vacancy_answers_smoke'); print('smoke-таблица удалена')"
+
+PS C:\hh-work\hw7> docker exec hh-kafka $k --bootstrap-server kafka:19092 --list
+
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261211184415
+**********************

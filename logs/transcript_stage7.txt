@@ -1,0 +1,48 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212040619
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 17892
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage7.txt
+PS C:\hh-work\hw7> docker compose exec stream python -u src/producer.py
+
+PS C:\hh-work\hw7> docker exec hh-kafka $g --bootstrap-server kafka:19092 --describe --group decision-service
+     rdkafka-4e294702-2f54-4b6d-8286-c81adbd28235 /172.20.0.3     rdkafka
+PS C:\hh-work\hw7> while ((Select-String -Path logs\decision_service.log -Pattern "offset=" -ErrorAction SilentlyContinue | Measure-Object).Count -lt 75) { Start-Sleep -Seconds 2 }
+PS C:\hh-work\hw7> docker exec hh-stream pkill -9 -f decision_service.py
+
+PS C:\hh-work\hw7> "УБИТ: " + (Get-Date -Format "yyyy-MM-dd HH:mm:ss")
+УБИТ: 2026-12-12 04:12:12
+PS C:\hh-work\hw7> docker exec hh-kafka $g --bootstrap-server kafka:19092 --describe --group decision-service
+     rdkafka-4e294702-2f54-4b6d-8286-c81adbd28235 /172.20.0.3     rdkafka
+PS C:\hh-work\hw7> Start-Sleep -Seconds 150
+PS C:\hh-work\hw7> docker exec hh-kafka $g --bootstrap-server kafka:19092 --describe --group decision-service
+     -               -               -
+PS C:\hh-work\hw7> "ПАУЗА ЗАКОНЧЕНА: " + (Get-Date -Format "yyyy-MM-dd HH:mm:ss")
+ПАУЗА ЗАКОНЧЕНА: 2026-12-12 04:16:01
+PS C:\hh-work\hw7> docker exec hh-kafka $g --bootstrap-server kafka:19092 --describe --group decision-service
+     rdkafka-4ae61196-ba39-4d78-8ddd-23d45bf3827b /172.20.0.3     rdkafka
+PS C:\hh-work\hw7> docker exec hh-kafka $g --bootstrap-server kafka:19092 --describe --group iceberg-sink
+    rdkafka-aabc7b9c-0ead-485b-a6c6-92bf48fa82a2 /172.20.0.3     rdkafka
+PS C:\hh-work\hw7> docker stats --no-stream
+
+PS C:\hh-work\hw7> ollama ps
+
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212042410
+**********************

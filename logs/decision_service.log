@@ -1,0 +1,155 @@
+2026-12-12T01:06:02Z [decision_service] старт: модель=tdecision-2b-16k, группа=decision-service, vacancies -> answers, кусок=8000 симв.
+2026-12-12T01:06:02Z [decision_service] назначен раздел vacancies[0]: закоммиченный offset группы = нет (чтение с начала топика)
+2026-12-12T01:06:29Z [decision_service] offset=0 vacancy_id=107118795 grade=senior (0.89) format=удалённо кусков=1 время=3170 мс | обработано 1, 2.2 вак./мин
+2026-12-12T01:06:32Z [decision_service] offset=1 vacancy_id=106870480 grade=senior (0.88) format=гибрид кусков=1 время=3170 мс | обработано 2, 4.0 вак./мин
+2026-12-12T01:06:36Z [decision_service] offset=2 vacancy_id=106666239 grade=senior (0.96) format=гибрид кусков=1 время=3442 мс | обработано 3, 5.4 вак./мин
+2026-12-12T01:06:48Z [decision_service] offset=3 vacancy_id=106662282 grade=senior (0.80) format=гибрид кусков=1 время=12660 мс | обработано 4, 5.2 вак./мин
+2026-12-12T01:06:59Z [decision_service] offset=4 vacancy_id=106633548 grade=senior (0.95) format=удалённо кусков=1 время=10478 мс | обработано 5, 5.3 вак./мин
+2026-12-12T01:07:06Z [decision_service] offset=5 vacancy_id=106631661 grade=senior (0.66) format=гибрид кусков=1 время=7167 мс | обработано 6, 5.6 вак./мин
+2026-12-12T01:07:15Z [decision_service] offset=6 vacancy_id=106580478 grade=senior (0.94) format=гибрид кусков=1 время=9272 мс | обработано 7, 5.7 вак./мин
+2026-12-12T01:07:23Z [decision_service] offset=7 vacancy_id=106563738 grade=middle (0.80) format=гибрид кусков=1 время=7791 мс | обработано 8, 5.9 вак./мин
+2026-12-12T01:07:29Z [decision_service] offset=8 vacancy_id=106563697 grade=senior (0.58) format=гибрид кусков=1 время=6148 мс | обработано 9, 6.2 вак./мин
+2026-12-12T01:07:36Z [decision_service] offset=9 vacancy_id=106563679 grade=middle (0.65) format=гибрид кусков=1 время=7163 мс | обработано 10, 6.4 вак./мин
+2026-12-12T01:07:41Z [decision_service] offset=10 vacancy_id=106563236 grade=senior (0.60) format=удалённо кусков=1 время=4352 мс | обработано 11, 6.7 вак./мин
+2026-12-12T01:07:43Z [decision_service] offset=11 vacancy_id=106411335 grade=senior (0.67) format=удалённо кусков=1 время=2640 мс | обработано 12, 7.1 вак./мин
+2026-12-12T01:07:48Z [decision_service] offset=12 vacancy_id=106408522 grade=senior (0.88) format=гибрид кусков=1 время=4870 мс | обработано 13, 7.3 вак./мин
+2026-12-12T01:07:53Z [decision_service] offset=13 vacancy_id=106402352 grade=senior (0.66) format=офис кусков=1 время=4361 мс | обработано 14, 7.6 вак./мин
+2026-12-12T01:07:55Z [decision_service] offset=14 vacancy_id=106402245 grade=senior (0.51) format=удалённо кусков=1 время=2541 мс | обработано 15, 8.0 вак./мин
+2026-12-12T01:07:58Z [decision_service] offset=15 vacancy_id=106389783 grade=middle (0.52) format=не указано кусков=1 время=2384 мс | обработано 16, 8.3 вак./мин
+2026-12-12T01:08:08Z [decision_service] offset=16 vacancy_id=106379403 grade=middle (0.54) format=гибрид кусков=1 время=10127 мс | обработано 17, 8.1 вак./мин
+2026-12-12T01:08:15Z [decision_service] offset=17 vacancy_id=106140983 grade=middle (0.85) format=не указано кусков=1 время=6787 мс | обработано 18, 8.2 вак./мин
+2026-12-12T01:08:19Z [decision_service] offset=18 vacancy_id=106133559 grade=senior (0.77) format=гибрид кусков=1 время=4606 мс | обработано 19, 8.3 вак./мин
+2026-12-12T01:08:24Z [decision_service] offset=19 vacancy_id=106107356 grade=senior (0.81) format=гибрид кусков=1 время=4382 мс | обработано 20, 8.5 вак./мин
+2026-12-12T01:08:33Z [decision_service] offset=20 vacancy_id=105952629 grade=senior (0.72) format=гибрид кусков=1 время=9400 мс | обработано 21, 8.4 вак./мин
+2026-12-12T01:08:36Z [decision_service] offset=21 vacancy_id=105952514 grade=middle (0.75) format=гибрид кусков=1 время=3112 мс | обработано 22, 8.6 вак./мин
+2026-12-12T01:08:41Z [decision_service] offset=22 vacancy_id=105912166 grade=senior (0.78) format=офис кусков=1 время=5290 мс | обработано 23, 8.7 вак./мин
+2026-12-12T01:08:45Z [decision_service] offset=23 vacancy_id=105864179 grade=senior (0.92) format=удалённо кусков=1 время=3790 мс | обработано 24, 8.8 вак./мин
+2026-12-12T01:08:48Z [decision_service] offset=24 vacancy_id=105784259 grade=senior (0.64) format=не указано кусков=1 время=2929 мс | обработано 25, 9.0 вак./мин
+2026-12-12T01:08:54Z [decision_service] offset=25 vacancy_id=105673218 grade=senior (0.86) format=гибрид кусков=1 время=5512 мс | обработано 26, 9.1 вак./мин
+2026-12-12T01:08:57Z [decision_service] offset=26 vacancy_id=104977766 grade=senior (0.78) format=удалённо кусков=1 время=3542 мс | обработано 27, 9.3 вак./мин
+2026-12-12T01:09:01Z [decision_service] offset=27 vacancy_id=104967197 grade=senior (0.81) format=гибрид кусков=1 время=4057 мс | обработано 28, 9.4 вак./мин
+2026-12-12T01:09:04Z [decision_service] offset=28 vacancy_id=104949909 grade=senior (0.74) format=удалённо кусков=1 время=3163 мс | обработано 29, 9.5 вак./мин
+2026-12-12T01:09:07Z [decision_service] offset=29 vacancy_id=104419737 grade=senior (0.51) format=не указано кусков=1 время=2765 мс | обработано 30, 9.7 вак./мин
+2026-12-12T01:09:12Z [decision_service] offset=30 vacancy_id=104003869 grade=senior (0.86) format=офис кусков=1 время=4881 мс | обработано 31, 9.8 вак./мин
+2026-12-12T01:09:18Z [decision_service] offset=31 vacancy_id=103973263 grade=senior (0.59) format=гибрид кусков=1 время=5645 мс | обработано 32, 9.8 вак./мин
+2026-12-12T01:09:22Z [decision_service] offset=32 vacancy_id=102301002 grade=senior (0.83) format=не указано кусков=1 время=4683 мс | обработано 33, 9.9 вак./мин
+2026-12-12T01:09:26Z [decision_service] offset=33 vacancy_id=102300871 grade=senior (0.83) format=не указано кусков=1 время=3888 мс | обработано 34, 10.0 вак./мин
+2026-12-12T01:09:31Z [decision_service] offset=34 vacancy_id=93233715 grade=senior (0.66) format=офис кусков=1 время=4726 мс | обработано 35, 10.1 вак./мин
+2026-12-12T01:09:35Z [decision_service] offset=35 vacancy_id=107271854 grade=senior (0.57) format=гибрид кусков=1 время=3739 мс | обработано 36, 10.2 вак./мин
+2026-12-12T01:09:40Z [decision_service] offset=36 vacancy_id=107268241 grade=middle (0.58) format=удалённо кусков=1 время=5212 мс | обработано 37, 10.2 вак./мин
+2026-12-12T01:09:47Z [decision_service] offset=37 vacancy_id=107256703 grade=middle (0.92) format=не указано кусков=1 время=7268 мс | обработано 38, 10.1 вак./мин
+2026-12-12T01:09:50Z [decision_service] offset=38 vacancy_id=107225638 grade=senior (0.84) format=удалённо кусков=1 время=2554 мс | обработано 39, 10.3 вак./мин
+2026-12-12T01:09:54Z [decision_service] offset=39 vacancy_id=107107040 grade=senior (0.51) format=офис кусков=1 время=4114 мс | обработано 40, 10.4 вак./мин
+2026-12-12T01:09:57Z [decision_service] offset=40 vacancy_id=107056834 grade=senior (0.63) format=гибрид кусков=1 время=3076 мс | обработано 41, 10.5 вак./мин
+2026-12-12T01:10:04Z [decision_service] offset=41 vacancy_id=106789523 grade=middle (0.61) format=гибрид кусков=1 время=6694 мс | обработано 42, 10.4 вак./мин
+2026-12-12T01:10:09Z [decision_service] offset=42 vacancy_id=106511564 grade=senior (0.51) format=гибрид кусков=1 время=5677 мс | обработано 43, 10.4 вак./мин
+2026-12-12T01:10:14Z [decision_service] offset=43 vacancy_id=106463673 grade=senior (0.72) format=удалённо кусков=1 время=4267 мс | обработано 44, 10.5 вак./мин
+2026-12-12T01:10:17Z [decision_service] offset=44 vacancy_id=106300076 grade=senior (0.82) format=офис кусков=1 время=3565 мс | обработано 45, 10.6 вак./мин
+2026-12-12T01:10:20Z [decision_service] offset=45 vacancy_id=106299802 grade=senior (0.55) format=офис кусков=1 время=2902 мс | обработано 46, 10.7 вак./мин
+2026-12-12T01:10:25Z [decision_service] offset=46 vacancy_id=106238540 grade=senior (0.82) format=гибрид кусков=1 время=5111 мс | обработано 47, 10.7 вак./мин
+2026-12-12T01:10:28Z [decision_service] offset=47 vacancy_id=106068568 grade=senior (0.82) format=не указано кусков=1 время=2700 мс | обработано 48, 10.8 вак./мин
+2026-12-12T01:10:31Z [decision_service] offset=48 vacancy_id=105880295 grade=senior (0.75) format=удалённо кусков=1 время=3514 мс | обработано 49, 10.9 вак./мин
+2026-12-12T01:10:36Z [decision_service] offset=49 vacancy_id=105815312 grade=senior (0.91) format=гибрид кусков=1 время=4647 мс | обработано 50, 11.0 вак./мин
+2026-12-12T01:10:42Z [decision_service] offset=50 vacancy_id=105771614 grade=senior (0.90) format=гибрид кусков=1 время=5695 мс | обработано 51, 10.9 вак./мин
+2026-12-12T01:10:46Z [decision_service] offset=51 vacancy_id=105768596 grade=middle (0.59) format=гибрид кусков=1 время=4672 мс | обработано 52, 11.0 вак./мин
+2026-12-12T01:10:51Z [decision_service] offset=52 vacancy_id=105032303 grade=senior (0.72) format=удалённо кусков=1 время=4088 мс | обработано 53, 11.0 вак./мин
+2026-12-12T01:10:56Z [decision_service] offset=53 vacancy_id=103573059 grade=senior (0.85) format=не указано кусков=1 время=5614 мс | обработано 54, 11.0 вак./мин
+2026-12-12T01:11:02Z [decision_service] offset=54 vacancy_id=102167698 grade=senior (0.93) format=не указано кусков=1 время=6290 мс | обработано 55, 11.0 вак./мин
+2026-12-12T01:11:05Z [decision_service] offset=55 vacancy_id=93315517 grade=senior (0.80) format=гибрид кусков=1 время=2819 мс | обработано 56, 11.1 вак./мин
+2026-12-12T01:11:10Z [decision_service] offset=56 vacancy_id=70940727 grade=senior (0.91) format=гибрид кусков=1 время=4907 мс | обработано 57, 11.1 вак./мин
+2026-12-12T01:11:13Z [decision_service] offset=57 vacancy_id=107216502 grade=middle (0.81) format=не указано кусков=1 время=2460 мс | обработано 58, 11.2 вак./мин
+2026-12-12T01:11:16Z [decision_service] offset=58 vacancy_id=107215446 grade=senior (0.96) format=не указано кусков=1 время=3030 мс | обработано 59, 11.3 вак./мин
+2026-12-12T01:11:21Z [decision_service] offset=59 vacancy_id=107212349 grade=senior (0.69) format=не указано кусков=1 время=4930 мс | обработано 60, 11.3 вак./мин
+2026-12-12T01:11:23Z [decision_service] offset=60 vacancy_id=107212224 grade=senior (0.85) format=удалённо кусков=1 время=2482 мс | обработано 61, 11.4 вак./мин
+2026-12-12T01:11:26Z [decision_service] offset=61 vacancy_id=107206473 grade=senior (0.77) format=удалённо кусков=1 время=3132 мс | обработано 62, 11.5 вак./мин
+2026-12-12T01:11:29Z [decision_service] offset=62 vacancy_id=107205435 grade=junior (0.80) format=гибрид кусков=1 время=2700 мс | обработано 63, 11.6 вак./мин
+2026-12-12T01:11:32Z [decision_service] offset=63 vacancy_id=107204801 grade=senior (0.83) format=удалённо кусков=1 время=2558 мс | обработано 64, 11.7 вак./мин
+2026-12-12T01:11:35Z [decision_service] offset=64 vacancy_id=107195421 grade=senior (0.77) format=гибрид кусков=1 время=3106 мс | обработано 65, 11.7 вак./мин
+2026-12-12T01:11:38Z [decision_service] offset=65 vacancy_id=107193034 grade=senior (0.76) format=гибрид кусков=1 время=3277 мс | обработано 66, 11.8 вак./мин
+2026-12-12T01:11:41Z [decision_service] offset=66 vacancy_id=107187520 grade=middle (0.77) format=гибрид кусков=1 время=3391 мс | обработано 67, 11.9 вак./мин
+2026-12-12T01:11:44Z [decision_service] offset=67 vacancy_id=107184195 grade=senior (0.82) format=удалённо кусков=1 время=3024 мс | обработано 68, 11.9 вак./мин
+2026-12-12T01:11:48Z [decision_service] offset=68 vacancy_id=107181321 grade=senior (0.93) format=гибрид кусков=1 время=3600 мс | обработано 69, 12.0 вак./мин
+2026-12-12T01:11:51Z [decision_service] offset=69 vacancy_id=107179778 grade=senior (0.90) format=удалённо кусков=1 время=2969 мс | обработано 70, 12.0 вак./мин
+2026-12-12T01:11:55Z [decision_service] offset=70 vacancy_id=107179291 grade=senior (0.54) format=гибрид кусков=1 время=4104 мс | обработано 71, 12.1 вак./мин
+2026-12-12T01:11:59Z [decision_service] offset=71 vacancy_id=107016314 grade=middle (0.56) format=гибрид кусков=1 время=4085 мс | обработано 72, 12.1 вак./мин
+2026-12-12T01:12:02Z [decision_service] offset=72 vacancy_id=107000997 grade=senior (0.54) format=гибрид кусков=1 время=3205 мс | обработано 73, 12.2 вак./мин
+2026-12-12T01:12:07Z [decision_service] offset=73 vacancy_id=106983794 grade=middle (0.49) format=удалённо кусков=1 время=4259 мс | обработано 74, 12.2 вак./мин
+2026-12-12T01:12:11Z [decision_service] offset=74 vacancy_id=106902710 grade=middle (0.65) format=гибрид кусков=1 время=3924 мс | обработано 75, 12.2 вак./мин
+2026-12-12T01:16:07Z [decision_service] старт: модель=tdecision-2b-16k, группа=decision-service, vacancies -> answers, кусок=8000 симв.
+2026-12-12T01:16:07Z [decision_service] назначен раздел vacancies[0]: закоммиченный offset группы = 75
+2026-12-12T01:16:11Z [decision_service] offset=75 vacancy_id=106900246 grade=senior (0.87) format=удалённо кусков=1 время=3874 мс | обработано 1, 15.2 вак./мин
+2026-12-12T01:16:15Z [decision_service] offset=76 vacancy_id=106892677 grade=senior (0.72) format=гибрид кусков=1 время=3923 мс | обработано 2, 15.2 вак./мин
+2026-12-12T01:16:19Z [decision_service] offset=77 vacancy_id=106736322 grade=senior (0.93) format=гибрид кусков=1 время=4160 мс | обработано 3, 14.9 вак./мин
+2026-12-12T01:16:27Z [decision_service] offset=78 vacancy_id=106472221 grade=middle (0.68) format=удалённо кусков=1 время=7052 мс | обработано 4, 12.6 вак./мин
+2026-12-12T01:16:31Z [decision_service] offset=79 vacancy_id=106457809 grade=senior (0.87) format=гибрид кусков=1 время=4332 мс | обработано 5, 12.8 вак./мин
+2026-12-12T01:16:36Z [decision_service] offset=80 vacancy_id=106443826 grade=middle (0.56) format=удалённо кусков=1 время=5348 мс | обработано 6, 12.5 вак./мин
+2026-12-12T01:16:40Z [decision_service] offset=81 vacancy_id=106217799 grade=senior (0.59) format=гибрид кусков=1 время=3396 мс | обработано 7, 13.0 вак./мин
+2026-12-12T01:16:44Z [decision_service] offset=82 vacancy_id=106204913 grade=senior (0.82) format=гибрид кусков=1 время=4423 мс | обработано 8, 13.1 вак./мин
+2026-12-12T01:16:47Z [decision_service] offset=83 vacancy_id=106194571 grade=middle (0.84) format=не указано кусков=1 время=2908 мс | обработано 9, 13.7 вак./мин
+2026-12-12T01:16:51Z [decision_service] offset=84 vacancy_id=106021179 grade=middle (0.92) format=гибрид кусков=1 время=4473 мс | обработано 10, 13.6 вак./мин
+2026-12-12T01:16:59Z [decision_service] offset=85 vacancy_id=106018958 grade=senior (0.78) format=гибрид кусков=1 время=7394 мс | обработано 11, 12.8 вак./мин
+2026-12-12T01:17:03Z [decision_service] offset=86 vacancy_id=106001465 grade=middle (0.65) format=удалённо кусков=1 время=3870 мс | обработано 12, 13.0 вак./мин
+2026-12-12T01:17:05Z [decision_service] offset=87 vacancy_id=105992374 grade=senior (0.52) format=удалённо кусков=1 время=2709 мс | обработано 13, 13.4 вак./мин
+2026-12-12T01:17:09Z [decision_service] offset=88 vacancy_id=105982752 grade=senior (0.76) format=не указано кусков=1 время=3461 мс | обработано 14, 13.7 вак./мин
+2026-12-12T01:17:14Z [decision_service] offset=89 vacancy_id=105977723 grade=junior (0.83) format=офис кусков=1 время=4807 мс | обработано 15, 13.6 вак./мин
+2026-12-12T01:17:18Z [decision_service] offset=90 vacancy_id=105965821 grade=senior (0.81) format=удалённо кусков=1 время=4306 мс | обработано 16, 13.6 вак./мин
+2026-12-12T01:17:23Z [decision_service] offset=91 vacancy_id=105952069 grade=senior (0.90) format=гибрид кусков=1 время=5191 мс | обработано 17, 13.5 вак./мин
+2026-12-12T01:17:28Z [decision_service] offset=92 vacancy_id=105908120 grade=senior (0.77) format=гибрид кусков=1 время=4632 мс | обработано 18, 13.4 вак./мин
+2026-12-12T01:17:31Z [decision_service] offset=93 vacancy_id=105901787 grade=middle (0.56) format=удалённо кусков=1 время=3595 мс | обработано 19, 13.6 вак./мин
+2026-12-12T01:17:35Z [decision_service] offset=94 vacancy_id=105901615 grade=senior (0.84) format=гибрид кусков=1 время=3710 мс | обработано 20, 13.7 вак./мин
+2026-12-12T01:17:39Z [decision_service] offset=95 vacancy_id=105848592 grade=senior (0.87) format=удалённо кусков=1 время=3424 мс | обработано 21, 13.8 вак./мин
+2026-12-12T01:17:42Z [decision_service] offset=96 vacancy_id=105848431 grade=senior (0.92) format=гибрид кусков=1 время=3363 мс | обработано 22, 14.0 вак./мин
+2026-12-12T01:17:45Z [decision_service] offset=97 vacancy_id=105762837 grade=senior (0.85) format=гибрид кусков=1 время=3387 мс | обработано 23, 14.1 вак./мин
+2026-12-12T01:17:50Z [decision_service] offset=98 vacancy_id=105754434 grade=senior (0.50) format=гибрид кусков=1 время=4531 мс | обработано 24, 14.1 вак./мин
+2026-12-12T01:17:56Z [decision_service] offset=99 vacancy_id=105754191 grade=senior (0.69) format=гибрид кусков=1 время=5859 мс | обработано 25, 13.8 вак./мин
+2026-12-12T01:18:00Z [decision_service] offset=100 vacancy_id=105745376 grade=senior (0.63) format=офис кусков=1 время=4687 мс | обработано 26, 13.8 вак./мин
+2026-12-12T01:18:06Z [decision_service] offset=101 vacancy_id=105654751 grade=middle (0.60) format=гибрид кусков=1 время=6013 мс | обработано 27, 13.6 вак./мин
+2026-12-12T01:18:11Z [decision_service] offset=102 vacancy_id=105517297 grade=middle (0.76) format=гибрид кусков=1 время=4151 мс | обработано 28, 13.6 вак./мин
+2026-12-12T01:18:15Z [decision_service] offset=103 vacancy_id=105378532 grade=senior (0.75) format=гибрид кусков=1 время=3955 мс | обработано 29, 13.7 вак./мин
+2026-12-12T01:18:17Z [decision_service] offset=104 vacancy_id=105375081 grade=senior (0.78) format=гибрид кусков=1 время=2774 мс | обработано 30, 13.9 вак./мин
+2026-12-12T01:18:22Z [decision_service] offset=105 vacancy_id=104692994 grade=senior (0.75) format=гибрид кусков=1 время=4274 мс | обработано 31, 13.9 вак./мин
+2026-12-12T01:18:26Z [decision_service] offset=106 vacancy_id=104550650 grade=senior (0.89) format=удалённо кусков=1 время=4551 мс | обработано 32, 13.8 вак./мин
+2026-12-12T01:18:33Z [decision_service] offset=107 vacancy_id=104067744 grade=senior (0.78) format=не указано кусков=1 время=7223 мс | обработано 33, 13.6 вак./мин
+2026-12-12T01:18:36Z [decision_service] offset=108 vacancy_id=103488996 grade=senior (0.72) format=офис кусков=1 время=3091 мс | обработано 34, 13.7 вак./мин
+2026-12-12T01:18:41Z [decision_service] offset=109 vacancy_id=102901636 grade=middle (0.82) format=гибрид кусков=1 время=4057 мс | обработано 35, 13.7 вак./мин
+2026-12-12T01:18:50Z [decision_service] offset=110 vacancy_id=97320862 grade=senior (0.65) format=удалённо кусков=1 время=9846 мс | обработано 36, 13.3 вак./мин
+2026-12-12T01:18:54Z [decision_service] offset=111 vacancy_id=97237017 grade=middle (0.83) format=гибрид кусков=1 время=3737 мс | обработано 37, 13.3 вак./мин
+2026-12-12T01:18:58Z [decision_service] offset=112 vacancy_id=93308522 grade=senior (0.68) format=гибрид кусков=1 время=3892 мс | обработано 38, 13.4 вак./мин
+2026-12-12T01:19:01Z [decision_service] offset=113 vacancy_id=93308229 grade=senior (0.81) format=гибрид кусков=1 время=3209 мс | обработано 39, 13.5 вак./мин
+2026-12-12T01:19:05Z [decision_service] offset=114 vacancy_id=93307572 grade=senior (0.71) format=гибрид кусков=1 время=3907 мс | обработано 40, 13.5 вак./мин
+2026-12-12T01:19:10Z [decision_service] offset=115 vacancy_id=92475709 grade=senior (0.84) format=гибрид кусков=1 время=4957 мс | обработано 41, 13.5 вак./мин
+2026-12-12T01:19:13Z [decision_service] offset=116 vacancy_id=91625371 grade=senior (0.72) format=гибрид кусков=1 время=3205 мс | обработано 42, 13.6 вак./мин
+2026-12-12T01:19:17Z [decision_service] offset=117 vacancy_id=90428617 grade=senior (0.88) format=гибрид кусков=1 время=3468 мс | обработано 43, 13.6 вак./мин
+2026-12-12T01:19:21Z [decision_service] offset=118 vacancy_id=82062804 grade=lead (0.69) format=не указано кусков=1 время=3952 мс | обработано 44, 13.7 вак./мин
+2026-12-12T01:19:24Z [decision_service] offset=119 vacancy_id=107157002 grade=middle (0.52) format=гибрид кусков=1 время=3027 мс | обработано 45, 13.7 вак./мин
+2026-12-12T01:19:30Z [decision_service] offset=120 vacancy_id=107154505 grade=senior (0.87) format=гибрид кусков=1 время=6173 мс | обработано 46, 13.6 вак./мин
+2026-12-12T01:19:36Z [decision_service] offset=121 vacancy_id=107154152 grade=senior (0.91) format=гибрид кусков=1 время=5841 мс | обработано 47, 13.5 вак./мин
+2026-12-12T01:19:39Z [decision_service] offset=122 vacancy_id=107148667 grade=middle (0.63) format=не указано кусков=1 время=3052 мс | обработано 48, 13.6 вак./мин
+2026-12-12T01:19:43Z [decision_service] offset=123 vacancy_id=107139714 grade=senior (0.96) format=удалённо кусков=1 время=3901 мс | обработано 49, 13.7 вак./мин
+2026-12-12T01:19:46Z [decision_service] offset=124 vacancy_id=107136868 grade=senior (0.56) format=гибрид кусков=1 время=3518 мс | обработано 50, 13.7 вак./мин
+2026-12-12T01:19:51Z [decision_service] offset=125 vacancy_id=107136264 grade=senior (0.84) format=удалённо кусков=1 время=4281 мс | обработано 51, 13.7 вак./мин
+2026-12-12T01:19:54Z [decision_service] offset=126 vacancy_id=107132813 grade=lead (0.71) format=гибрид кусков=1 время=3546 мс | обработано 52, 13.8 вак./мин
+2026-12-12T01:19:57Z [decision_service] offset=127 vacancy_id=107131357 grade=senior (0.54) format=гибрид кусков=1 время=2787 мс | обработано 53, 13.9 вак./мин
+2026-12-12T01:20:00Z [decision_service] offset=128 vacancy_id=107131116 grade=senior (0.82) format=гибрид кусков=1 время=2976 мс | обработано 54, 13.9 вак./мин
+2026-12-12T01:20:04Z [decision_service] offset=129 vacancy_id=107130868 grade=senior (0.87) format=удалённо кусков=1 время=4348 мс | обработано 55, 13.9 вак./мин
+2026-12-12T01:20:09Z [decision_service] offset=130 vacancy_id=107129315 grade=senior (0.77) format=гибрид кусков=1 время=4836 мс | обработано 56, 13.9 вак./мин
+2026-12-12T01:20:12Z [decision_service] offset=131 vacancy_id=107117875 grade=middle (0.73) format=удалённо кусков=1 время=2728 мс | обработано 57, 14.0 вак./мин
+2026-12-12T01:20:15Z [decision_service] offset=132 vacancy_id=107114982 grade=senior (0.84) format=не указано кусков=1 время=2852 мс | обработано 58, 14.1 вак./мин
+2026-12-12T01:20:22Z [decision_service] offset=133 vacancy_id=107114823 grade=middle (0.86) format=гибрид кусков=1 время=7663 мс | обработано 59, 13.9 вак./мин
+2026-12-12T01:20:25Z [decision_service] offset=134 vacancy_id=107114183 grade=senior (0.94) format=не указано кусков=1 время=3085 мс | обработано 60, 14.0 вак./мин
+2026-12-12T01:20:29Z [decision_service] offset=135 vacancy_id=107106150 grade=senior (0.72) format=удалённо кусков=1 время=3788 мс | обработано 61, 14.0 вак./мин
+2026-12-12T01:20:37Z [decision_service] offset=136 vacancy_id=107078912 grade=senior (0.90) format=гибрид кусков=1 время=7705 мс | обработано 62, 13.8 вак./мин
+2026-12-12T01:20:42Z [decision_service] offset=137 vacancy_id=103242934 grade=senior (0.80) format=удалённо кусков=1 время=4965 мс | обработано 63, 13.8 вак./мин
+2026-12-12T01:20:47Z [decision_service] offset=138 vacancy_id=70940722 grade=senior (0.65) format=гибрид кусков=1 время=5138 мс | обработано 64, 13.7 вак./мин
+2026-12-12T01:20:52Z [decision_service] offset=139 vacancy_id=107087584 grade=senior (0.92) format=гибрид кусков=1 время=4480 мс | обработано 65, 13.7 вак./мин
+2026-12-12T01:20:55Z [decision_service] offset=140 vacancy_id=107086965 grade=senior (0.70) format=гибрид кусков=1 время=3174 мс | обработано 66, 13.8 вак./мин
+2026-12-12T01:20:58Z [decision_service] offset=141 vacancy_id=107086238 grade=senior (0.92) format=не указано кусков=1 время=3041 мс | обработано 67, 13.8 вак./мин
+2026-12-12T01:21:02Z [decision_service] offset=142 vacancy_id=107085777 grade=senior (0.63) format=гибрид кусков=1 время=3964 мс | обработано 68, 13.9 вак./мин
+2026-12-12T01:21:05Z [decision_service] offset=143 vacancy_id=107075392 grade=senior (0.93) format=гибрид кусков=1 время=3728 мс | обработано 69, 13.9 вак./мин
+2026-12-12T01:21:09Z [decision_service] offset=144 vacancy_id=107074081 grade=senior (0.68) format=удалённо кусков=1 время=3620 мс | обработано 70, 13.9 вак./мин
+2026-12-12T01:21:11Z [decision_service] offset=145 vacancy_id=107072043 grade=senior (0.70) format=удалённо кусков=1 время=2268 мс | обработано 71, 14.0 вак./мин
+2026-12-12T01:21:17Z [decision_service] offset=146 vacancy_id=107070951 grade=senior (0.51) format=гибрид кусков=1 время=6132 мс | обработано 72, 13.9 вак./мин
+2026-12-12T01:21:23Z [decision_service] offset=147 vacancy_id=107059898 grade=senior (0.93) format=не указано кусков=1 время=5298 мс | обработано 73, 13.9 вак./мин
+2026-12-12T01:21:29Z [decision_service] offset=148 vacancy_id=107054577 grade=senior (0.94) format=не указано кусков=1 время=6204 мс | обработано 74, 13.8 вак./мин
+2026-12-12T01:21:35Z [decision_service] offset=149 vacancy_id=107052622 grade=senior (0.93) format=не указано кусков=1 время=6272 мс | обработано 75, 13.7 вак./мин
+2026-12-12T01:24:32Z [decision_service] остановлен штатно, обработано в этом запуске: 75

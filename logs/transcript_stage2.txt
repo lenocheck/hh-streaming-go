@@ -1,0 +1,146 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261211153844
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 17276
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage2.txt
+PS C:\hh-work\hw7> Copy-Item C:\hh-work\hw6\warehouse C:\hh-work\hw6\warehouse_backup_pre_hw7 -Recurse
+PS C:\hh-work\hw7> Copy-Item C:\hh-work\hw6\src\spark_common.py src\
+PS C:\hh-work\hw7> docker compose build stream
+ => => exporting manifest list sha256:ed88daaae41e79e70f32e58feacaa3db0ed6ae2265154ed86273e78ef69826e0                                                                        0.0s
+ => => naming to docker.io/library/hh-stream:1.0                                                                                                                              0.0s
+ => => unpacking to docker.io/library/hh-stream:1.0                                                                                                                           0.3s
+ => resolving provenance for metadata file                                                                                                                                    0.0s
+[+] build 1/1
+ ✔ Image hh-stream:1.0 Built                                                                                                                                                  23.6s
+PS C:\hh-work\hw7> docker compose run --rm -T --no-deps stream pip list 2>$null | Select-String "confluent|jsonschema|requests|pyiceberg|pyarrow"
+docker :  Network hw7_default Creating 
+строка:1 знак:1
++ docker compose run --rm -T --no-deps stream pip list 2>$null | Select ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Network hw7_default Creating :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ Network hw7_default Created
+ Container hw7-stream-run-07aeee764075 Creating
+ Container hw7-stream-run-07aeee764075 Created
+
+confluent-kafka           2.16.2
+jsonschema                4.26.0
+jsonschema-specifications 2025.9.1
+pyarrow                   19.0.1
+pyiceberg                 0.9.1
+pyiceberg_core            0.4.0
+requests                  2.34.2
+
+
+PS C:\hh-work\hw7> docker compose run --rm -T --no-deps stream python src/10_prepare_batch.py 2>&1 | Tee-Object -FilePath outputs\stage2_batch.txt
+docker :  Container hw7-stream-run-4e15f07c00e2 Creating
+строка:1 знак:1
++ docker compose run --rm -T --no-deps stream python src/10_prepare_bat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container hw7-...c00e2 Creating :String
+   ) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+ Container hw7-stream-run-4e15f07c00e2 Created
+вакансий в silver: 2556
+описаний найдено в bronze: 2556 из 2556
+пустых описаний среди всех: 0; уникальных описаний: 1905 из 2556
+
+просмотрено вакансий: 158, пропущено дублей описания: 8, отобрано: 150
+пустых описаний в батче: 0
+период публикации батча: 2024-09-10 ... 2024-09-14 (дней: 5)
+длина описания, символов: min 536, медиана 1849, p90 3649, max 6402
+  длиннее 1000 симв.: 143
+  длиннее 2000 симв.: 64
+  длиннее 4000 симв.: 10
+  длиннее 8000 симв.: 0
+
+первые 5 вакансий батча:
+  2024-09-14  107118795  Golang Developer
+  2024-09-14  106870480  Ведущий рaзработчик (GO)
+  2024-09-14  106666239  Golang Developer (Senior lvl)
+  2024-09-14  106662282  Go+PHP разработчик в команду электричек сервиса путешествий
+  2024-09-14  106633548  Python\Go разработчик
+
+20 самых длинных вакансий батча (для проверки модели):
+  106662282    6402 симв.  Go+PHP разработчик в команду электричек сервиса путешес
+  106633548    6144 симв.  Python\Go разработчик
+  97320862    5653 симв.  Tech Lead Golang
+  106580478    5129 симв.  Go developer в команду единой выдачи сервиса путешестви
+  106379403    4950 симв.  Go/Python developer (с Kubernetes) в команду DevCore се
+  105952629    4435 симв.  Go developer в команду отелей сервиса путешествий
+  106018958    4387 симв.  Golang разработчик
+  107078912    4174 симв.  Senior Golang разработчик (FinTech)
+  106563738    4123 симв.  Go Developer в команду автоматизации отчётности в серви
+  107256703    4056 симв.  Разработчик Java, Rust, Golang, Python (Middle)
+  107114823    3964 симв.  Middle Go Developer
+  104067744    3956 симв.  Golang developer
+  106472221    3731 симв.  Middle/Middle+ Go developer (команда Deckhouse Delivery
+  106631661    3701 симв.  Go+PHP developer в команду авиа
+  106563679    3649 симв.  Go разработчик в команду кросс-сейла
+  102167698    3570 симв.  Senior Golang Developer (Backend)
+  106140983    3283 симв.  Junior+/Middle Golang разработчик
+  107154505    3228 симв.  Senior Golang-разработчик (DevPlatform)
+  107154152    3217 симв.  Senior Golang Developer (хранилище)
+  107054577    3153 симв.  Senior Golang разработчик [Shop.mts]
+
+записано: /app/data/batch.jsonl (150), /app/data/longest20.jsonl (20)
+PS C:\hh-work\hw7> (Get-Content data\batch.jsonl).Count
+150
+PS C:\hh-work\hw7> (Get-Content data\longest20.jsonl).Count
+20
+PS C:\hh-work\hw7> Get-Content data\batch.jsonl -TotalCount 1 | ForEach-Object { $_.Substring(0, [Math]::Min(400, $_.Length)) }
+{"vacancy_id": 107118795, "name": "Golang Developer", "description": "EnjoyPro - СЌС‚Рѕ РєРѕРјР°РЅРґР° СЌРєСЃРїРµСЂС‚РѕРІ РІ РѕР±Р»Р°СЃС‚Рё РІС‹СЃРѕРєРёС… С‚РµС…РЅРѕР»РѕРіРёР№ Рё СЂР°Р·СЂР°Р±РѕС‚РєРё РїСЂРѕРіСЂР°РјРјРЅРѕРіРѕ РѕР±РµСЃРїРµС‡РµРЅРёСЏ. РџСЂРѕРµРєС‚ РІ СЃС„РµСЂРµ РёРЅС„РѕСЂРјР°С†РёРѕРЅРЅРѕР№ Р±РµР·РѕРїР°СЃРЅРѕСЃС‚Рё - Р°РЅР°Р»РёР· СЃС‚Р°С‚РёСЃС‚РёРєРё СЃРµС‚РµРІРѕРіРѕ С‚СЂР°С„РёРєР°. Р
+PS C:\hh-work\hw7> Get-Content data\batch.jsonl -Encoding utf8 -TotalCount 1 | ForEach-Object { $_.Substring(0, [Math]::Min(400, $_.Length)) }
+{"vacancy_id": 107118795, "name": "Golang Developer", "description": "EnjoyPro - это команда экспертов в области высоких технологий и разработки программного обеспечения. Проект в сфере информационной безопасности - анализ статистики сетевого трафика. Обязанности : Участие в разработке ПО анализа статистических данных (в т.ч. в реальном времени); Выстраивание архитектуры решения; R&D; Изучение про
+PS C:\hh-work\hw7> Get-ChildItem -Recurse -Depth 1 | Select-Object FullName | Out-String -Width 200
+
+FullName                                    
+--------                                    
+C:\hh-work\hw7\data                         
+C:\hh-work\hw7\logs                         
+C:\hh-work\hw7\outputs                      
+C:\hh-work\hw7\report_img                   
+C:\hh-work\hw7\results                      
+C:\hh-work\hw7\schemas                      
+C:\hh-work\hw7\scripts                      
+C:\hh-work\hw7\src                          
+C:\hh-work\hw7\compose.yaml                 
+C:\hh-work\hw7\Dockerfile                   
+C:\hh-work\hw7\requirements.txt             
+C:\hh-work\hw7\data\batch.jsonl             
+C:\hh-work\hw7\data\longest20.jsonl         
+C:\hh-work\hw7\logs\transcript_stage2.txt   
+C:\hh-work\hw7\outputs\stage2_batch.txt     
+C:\hh-work\hw7\schemas\answers.schema.json  
+C:\hh-work\hw7\schemas\vacancies.schema.json
+C:\hh-work\hw7\scripts\create_topics.ps1    
+C:\hh-work\hw7\src\__pycache__              
+C:\hh-work\hw7\src\10_prepare_batch.py      
+C:\hh-work\hw7\src\30_model_check.py        
+C:\hh-work\hw7\src\40_check_table.py        
+C:\hh-work\hw7\src\common.py                
+C:\hh-work\hw7\src\decide.py                
+C:\hh-work\hw7\src\decision_service.py      
+C:\hh-work\hw7\src\producer.py              
+C:\hh-work\hw7\src\sink.py                  
+C:\hh-work\hw7\src\spark_common.py
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261211162355
+**********************

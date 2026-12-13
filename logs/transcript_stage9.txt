@@ -1,0 +1,45 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212081209
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 17892
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage9.txt
+PS C:\hh-work\hw7> docker compose exec -T stream sh -c "python src/50_metrics.py 2>&1 | tee results/metrics_summary.txt"
+
+PS C:\hh-work\hw7> docker compose exec -T stream sh -c "python src/51_speed_series.py 2>&1 | tee outputs/stage9_speed_series.txt"
+
+PS C:\hh-work\hw7> Get-ChildItem C:\hh-work\hw6\warehouse\gold.db\vacancy_answers_smoke -Recurse -File | Measure-Object
+
+
+Count    : 0
+Average  :
+Sum      :
+Maximum  :
+Minimum  :
+Property :
+
+
+
+PS C:\hh-work\hw7> Remove-Item C:\hh-work\hw6\warehouse\gold.db\vacancy_answers_smoke -Recurse
+PS C:\hh-work\hw7> docker compose exec -T stream python -c "from spark_common import get_pyiceberg; print(get_pyiceberg().list_tables('gold'))"
+
+PS C:\hh-work\hw7> docker compose exec -T stream sh -c "python src/60_quality_check.py 2>&1 | tee results/quality_check.txt"
+
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212081704
+**********************

@@ -1,0 +1,41 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212040411
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 17892
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage6.txt
+PS C:\hh-work\hw7> $k = "/opt/kafka/bin/kafka-topics.sh"
+PS C:\hh-work\hw7> $g = "/opt/kafka/bin/kafka-consumer-groups.sh"
+PS C:\hh-work\hw7> docker compose up -d kafka stream
+
+PS C:\hh-work\hw7> docker compose exec -T stream printenv MODEL MODEL_LABEL CHUNK_CHARS
+
+PS C:\hh-work\hw7> docker compose exec -T stream python -c "import decide as D; print(list(D.QUESTIONS))"
+
+PS C:\hh-work\hw7> docker compose exec -T stream python -c "from spark_common import get_pyiceberg; print(get_pyiceberg().list_tables('gold'))"
+
+PS C:\hh-work\hw7> docker exec hh-kafka $k --bootstrap-server kafka:19092 --list
+
+PS C:\hh-work\hw7> docker exec hh-kafka $g --bootstrap-server kafka:19092 --list
+
+PS C:\hh-work\hw7> Remove-Item logs\producer.log, logs\decision_service.log, logs\sink.log, results\metrics_run.csv -ErrorAction SilentlyContinue
+PS C:\hh-work\hw7> ollama ps
+
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212040537
+**********************

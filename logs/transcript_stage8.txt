@@ -1,0 +1,85 @@
+﻿**********************
+Начало записи сценария Windows PowerShell
+Время начала: 20261212042506
+Имя пользователя: DESKTOP-FR52ED9\Honor
+Запуск от имени пользователя: DESKTOP-FR52ED9\Honor
+Имя конфигурации: 
+Компьютер: DESKTOP-FR52ED9 (Microsoft Windows NT 10.0.26300.0)
+Ведущее приложение: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+ИД процесса: 17892
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Транскрибирование запущено, выходной файл logs\transcript_stage8.txt
+PS C:\hh-work\hw7> docker compose exec -T stream sh -c "python src/40_check_table.py --export results/vacancy_answers.csv 2>&1 | tee outputs/stage8_check_table.txt"
+
+PS C:\hh-work\hw7> docker compose exec -T stream sh -c "python src/41_check_topics.py 2>&1 | tee outputs/stage8_check_topics.txt"
+
+PS C:\hh-work\hw7> docker compose exec -T stream sh -c "python src/50_metrics.py 2>&1 | tee results/metrics_summary.txt"
+
+PS C:\hh-work\hw7> docker compose exec -T stream python -c "from spark_common import get_pyiceberg; t=get_pyiceberg().load_table('gold.vacancy_answers'); print(t.schema()); print('снимков:', len(t.snapshots())); print('файлов данных:', len(list(t.scan().plan_files())))"
+
+PS C:\hh-work\hw7> Get-ChildItem C:\hh-work\hw6\warehouse\gold.db
+
+
+    Каталог: C:\hh-work\hw6\warehouse\gold.db
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        05.12.2026     15:46                skill_stacks
+d-----        12.12.2026      3:40                vacancy_answers
+d-----        11.12.2026     18:35                vacancy_answers_smoke
+
+
+PS C:\hh-work\hw7> Get-Content results\vacancy_answers.csv -Encoding utf8 -TotalCount 4
+vacancy_id,grade,work_format,model,answered_at,grade_confidence,n_chunks,latency_ms
+107271854,senior,гибрид,T-Decision-1-2B,2026-12-12T01:09:35,0.5666,1,3739
+107268241,middle,удалённо,T-Decision-1-2B,2026-12-12T01:09:40,0.5802,1,5212
+107256703,middle,не указано,T-Decision-1-2B,2026-12-12T01:09:47,0.9174,1,7268
+PS C:\hh-work\hw7> (Get-Content results\vacancy_answers.csv -Encoding utf8).Count
+151
+PS C:\hh-work\hw7> Get-ChildItem logs, results, outputs | Select-Object FullName | Out-String -Width 200
+
+FullName                                                        
+--------                                                        
+C:\hh-work\hw7\logs\decision_service.log                        
+C:\hh-work\hw7\logs\decision_service_smoke.log                  
+C:\hh-work\hw7\logs\producer.log                                
+C:\hh-work\hw7\logs\producer_smoke.log                          
+C:\hh-work\hw7\logs\sink.log                                    
+C:\hh-work\hw7\logs\sink_smoke.log                              
+C:\hh-work\hw7\logs\transcript_stage2.txt                       
+C:\hh-work\hw7\logs\transcript_stage3.txt                       
+C:\hh-work\hw7\logs\transcript_stage4.txt                       
+C:\hh-work\hw7\logs\transcript_stage5.txt                       
+C:\hh-work\hw7\logs\transcript_stage6.txt                       
+C:\hh-work\hw7\logs\transcript_stage7.txt                       
+C:\hh-work\hw7\logs\transcript_stage8.txt                       
+C:\hh-work\hw7\results\metrics_run.csv                          
+C:\hh-work\hw7\results\metrics_summary.txt                      
+C:\hh-work\hw7\results\model_check_tdecision-2b-16k_c1000_FG.csv
+C:\hh-work\hw7\results\model_check_tdecision-2b-16k_c1000_GF.csv
+C:\hh-work\hw7\results\model_check_tdecision-2b-16k_c2000_FG.csv
+C:\hh-work\hw7\results\model_check_tdecision-2b-16k_c2000_GF.csv
+C:\hh-work\hw7\results\vacancy_answers.csv                      
+C:\hh-work\hw7\outputs\stage2_batch.txt                         
+C:\hh-work\hw7\outputs\stage4_check_FG_c1000.txt                
+C:\hh-work\hw7\outputs\stage4_check_FG_c2000.txt                
+C:\hh-work\hw7\outputs\stage4_check_GF_c1000.txt                
+C:\hh-work\hw7\outputs\stage4_check_GF_c2000.txt                
+C:\hh-work\hw7\outputs\stage4_debug.txt                         
+C:\hh-work\hw7\outputs\stage4_probe.txt                         
+C:\hh-work\hw7\outputs\stage8_check_table.txt                   
+C:\hh-work\hw7\outputs\stage8_check_topics.txt
+PS C:\hh-work\hw7> Stop-Transcript
+**********************
+Конец записи протокола Windows PowerShell
+Время окончания: 20261212081129
+**********************
